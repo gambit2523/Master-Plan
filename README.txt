@@ -1,0 +1,6 @@
+MASTER PLAN 1.0 — iPhone installation
+1. Extract the ZIP in Files. Keep all four app files together.
+2. Publish the folder to a static HTTPS host. A free GitHub Pages public repository is one option: create a repository, upload index.html, manifest.webmanifest, sw.js and icon.png to its root, then enable Pages from the main branch / root in repository Settings. GitHub mobile Safari may require Request Desktop Website. Only publish source files, NEVER financial backups.
+3. Open the resulting HTTPS site in Safari, wait for it to load, then Share > Add to Home Screen (may be under More). Open the installed icon while online once, then close and reopen it in airplane mode to verify offline operation.
+4. Enter records in the installed app, not in the browser preview. Export backups regularly to On My iPhone. Browser and installed app storage may differ. Removing the app or clearing website data may erase records.
+No backend, tracking, bank connections or external APIs. Hosting is needed for initial install and recovery; ongoing offline operation depends on iOS retaining cached files. Example FX rates are not current quotes. No real financial data is included. Phase 1 has records, dashboard, currencies, basic scenarios and loan calculator. Detailed investment, goal, retirement, historical FX and account modules are future work. Not tested on physical iPhone.
